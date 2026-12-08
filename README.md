@@ -2,6 +2,10 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+Auth.js requires a secret. Add a cryptographically random `AUTH_SECRET` to
+`.env.local` before starting the app, and configure the same variable in your
+deployment environment. Keep the secret private and do not commit it.
+
 First, run the development server:
 
 ```bash
